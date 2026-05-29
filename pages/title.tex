@@ -8,9 +8,6 @@
   }
 
   \vspace{5mm}
-  {\huge\MakeUppercase{School of \getSchool{} --- \getFaculty{}} \par}
-
-  \vspace{5mm}
   {\large\MakeUppercase{\getUniversity{}} \par}
 
   \vspace{20mm}
@@ -30,8 +27,4 @@
     Submission Date: & \getSubmissionDate{} \\
   \end{tabular}
 
-  \IfFileExists{logos/faculty-\fg.pdf}{%
-    \vfill{}
-    \includegraphics[height=20mm]{logos/faculty-\fg.pdf}
-  }{}
 \end{titlepage}
