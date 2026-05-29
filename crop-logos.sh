@@ -6,7 +6,7 @@ command -v pdfcrop >/dev/null 2>&1 || {
   exit 1
 }
 
-LOGOS="tum-black tum-white"
+LOGOS="nak-black nak-white"
 
 for logo in ${LOGOS}
 do
